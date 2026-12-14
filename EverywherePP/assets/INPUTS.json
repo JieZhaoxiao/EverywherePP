@@ -1,0 +1,8 @@
+{
+  "data/labels.csv": "aba3e41607a2b19edc5d2da6976876144a1265dcad0bdcd61e2233d1eb80f6f2",
+  "api/prompt.txt": "13a4bd2ba4cef3f275b505384f7e366950faf6ab0e12b1183b78dcca1a443a45",
+  "api/system_prompt.txt": "a378cb246112ea3c00949b2093a235f9b4dbf6b3c528aca43396d4818df52e2e",
+  "api/class_names.json": "8159f044b8abbb5c1ccbbffb402305119327f4343057bc2c3ccf57ac60fba90d",
+  "EverywherePP/assets/rankings_M4.json": "21b22aa9a52c25d41bfe28f4e86fa9830b3d4a93c058d5b6ac3766cdeac8f4a4",
+  "EverywherePP/panels.json": "ede476e71c8db4c739cbb94f07c420d04e008ed9d8a91c59d1f0d0baa8794e15"
+}

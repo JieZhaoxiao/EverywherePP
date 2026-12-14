@@ -1,0 +1,116 @@
+{
+  "output/IDAA_Res-50": {
+    "method": "idaa",
+    "source": "resnet50",
+    "variant": "native",
+    "M": 4,
+    "N": 0,
+    "temperature": 2,
+    "side": 224,
+    "updates": 199,
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 1
+    },
+    "batch_size": 5,
+    "sampling": "weighted",
+    "geometry": "window",
+    "protocol": "csv1000",
+    "generation_signature": "5acfc15a6061ebcc0330db6a2c077e6b35b387a2261ece59d1451f364101fd37"
+  },
+  "output/IDAA+everywhere_Res-50": {
+    "method": "idaa",
+    "source": "resnet50",
+    "variant": "everywhere",
+    "M": 4,
+    "N": 9,
+    "temperature": 2,
+    "side": 224,
+    "updates": 199,
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 1
+    },
+    "batch_size": 5,
+    "sampling": "original_random",
+    "geometry": "cell",
+    "protocol": "csv1000",
+    "generation_signature": "550a0a1781cf2482c00a1beb40a906add2c14346fe51230cd59ae134bd2cc7e7"
+  },
+  "output/IDAA+everywhere++_Res-50": {
+    "method": "idaa",
+    "source": "resnet50",
+    "variant": "lgc",
+    "M": 4,
+    "N": 9,
+    "temperature": 2,
+    "side": 224,
+    "updates": 199,
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 1
+    },
+    "batch_size": 5,
+    "sampling": "weighted",
+    "geometry": "window",
+    "protocol": "csv1000",
+    "generation_signature": "2341043e33317e97fcf7d4fae0d8949893c56f84b2b71685ec71d1170e1e26fe"
+  },
+  "output/CFM_Res-50": {
+    "method": "cfm",
+    "source": "resnet50",
+    "variant": "native",
+    "M": 4,
+    "N": 0,
+    "temperature": 2,
+    "side": 224,
+    "updates": 199,
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.00784313725490196
+    },
+    "batch_size": 5,
+    "sampling": "weighted",
+    "geometry": "window",
+    "protocol": "csv1000",
+    "generation_signature": "34402fdfb83b069418b46b46c1ab7ed357846a8be479d1ef117e30e9c99d57de"
+  },
+  "output/CFM+everywhere_Res-50": {
+    "method": "cfm",
+    "source": "resnet50",
+    "variant": "everywhere",
+    "M": 4,
+    "N": 9,
+    "temperature": 2,
+    "side": 224,
+    "updates": 199,
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.00784313725490196
+    },
+    "batch_size": 5,
+    "sampling": "original_random",
+    "geometry": "cell",
+    "protocol": "csv1000",
+    "generation_signature": "42e03c8c2eeeb5dac03e9a75515e4dad39ed23f35ca1c95dd10be8176b71c1ce"
+  },
+  "output/CFM+everywhere++_Res-50": {
+    "method": "cfm",
+    "source": "resnet50",
+    "variant": "lgc",
+    "M": 4,
+    "N": 9,
+    "temperature": 2,
+    "side": 224,
+    "updates": 199,
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.00784313725490196
+    },
+    "batch_size": 5,
+    "sampling": "weighted",
+    "geometry": "window",
+    "protocol": "csv1000",
+    "generation_signature": "97b673528744bd1cdb2988882b9d65bfd44463ad0a5a1a7e87c7b65d2d135814"
+  }
+}

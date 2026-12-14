@@ -1,0 +1,21 @@
+{
+  "campaign": "lgc_paper_complete_m4n9t2_224_u199_20261211",
+  "functions": {
+    "cfm.py": "engine_cfm.py: masks, di, CFM, attack",
+    "views.py": "engine_methods.py: Views, rankings supplied by the caller",
+    "idaa.py": "everywhere_e1_table2_sixmethods_m4n9_20261208/engine.py: idaa",
+    "benchmark.py": "common.py: numerics; portable CLI for the six panels"
+  },
+  "source_sha256": {
+    "engine_cfm.py": "cf4a73abec9c5d1dbbe6ed70547cd58dfa1555b5eb489f3eeace594e1379700c",
+    "engine_methods.py": "cafc317a5d3dd6671666ffc8388986cdd5ea7a128660f0bb0ed8b32118ef8e9c",
+    "engine.py": "f20333f3bc866050a5817637e895ddfea49bc6349981b2fb4a6de0acbe4d5d00",
+    "ranking.py": "9b464a3c4306e512255f2caf5ae8fbcdee9a72deed143d885728d01afdc5eb56",
+    "M4.json": "08548e417064e126b10d0a5ca6f72e4dab0ad24bfb171ff247d71dc403caf653",
+    "classifiers.py": "aa8e5f14e5e2462e3a6871647d5527537f3c88635ab0b7c5da8418bac175ffce",
+    "models_campaign.py": "2eb17d6f4cbf43baf652481732fb86ebb2be3dbdb4f07943f05f8a8484939550",
+    "caption_match.py": "c88dd0efa6eb3db4beb062dc29e5df8cd896d61d5ab94c2279d0e465e6b1b1be",
+    "eval_worker_v2.py": "124e24df1a65d09a87fd416bf76a4892a2d7a700893cdccbaa6fb4dc459c25d4",
+    "common.py": "dda28ba414f0ee7250a94093bcbb66542444fe4be8365dbb4475159c8cafd714"
+  }
+}

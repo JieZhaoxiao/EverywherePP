@@ -1,0 +1,6 @@
+open_clip_torch==3.3.0
+transformers>=5.17,<6
+accelerate>=1.10
+sentencepiece>=0.2
+nltk>=3.9
+protobuf>=4

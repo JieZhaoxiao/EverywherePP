@@ -1,0 +1,40 @@
+{
+  "CNN": [
+    "resnet50",
+    "densenet121",
+    "inception_v3",
+    "vgg16",
+    "mobilenet_v2",
+    "convnext_tiny"
+  ],
+  "Transformer": [
+    "vit_base_patch16_224",
+    "swin_tiny_patch4_window7_224",
+    "pit_b_224",
+    "cait_s24_224",
+    "beit_base_patch16_224",
+    "crossvit_15_240"
+  ],
+  "Hybrid": [
+    "visformer_small",
+    "levit_256"
+  ],
+  "CLIP": [
+    "clip_rn50",
+    "clip_vit_b32",
+    "openclip_h14",
+    "siglip"
+  ],
+  "MLLM": [
+    "blip2_flan_t5_xl",
+    "instructblip_vicuna_13b",
+    "llava_1_5_7b",
+    "internvl3_8b",
+    "qwen3_5_9b"
+  ],
+  "EnsembleAdv": [
+    "ens3_adv_inception_v3",
+    "ens4_adv_inception_v3",
+    "ens_adv_inception_resnet_v2"
+  ]
+}

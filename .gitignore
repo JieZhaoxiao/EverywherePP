@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!api/.env.example
+.venv/
+*.local.json
+*.pth
+*.pt
+*.safetensors
+reproduced/
+reports/
+weights/
+*.npy
+*.local.json.tmp

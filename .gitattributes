@@ -1,0 +1,9 @@
+# Preserve the archived bytes checked by verify on Windows and Linux.
+TransferAttack/** -text
+evaluation/defense/** -text
+data/labels.csv -text
+api/*.txt -text
+api/class_names.json -text
+EverywherePP/panels.json -text
+EverywherePP/assets/rankings_M4.json -text
+*.png binary

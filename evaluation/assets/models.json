@@ -1,0 +1,524 @@
+{
+  "resnet50": {
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 299,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "checkpoint_sha256": "3ce1c0adebfa0371435c97516dbb1a0c5ac22ad708b2e30d02b9741c2800a011",
+    "source_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+    "weights_id": "ResNet50_Weights.IMAGENET1K_V2"
+  },
+  "densenet121": {
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "checkpoint_sha256": "ca22a6c474c1bc8d7f9c6b21ee39543ca62f0dc7e0d3342bce29a95fad5d5425",
+    "source_sha256": "a639ec97d7c33b07ae66f0b5fb7d0192f95a3b11b7576c66c0126c2a727c4395",
+    "weights_id": "DenseNet121_Weights.IMAGENET1K_V1"
+  },
+  "inception_v3": {
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "size": 299,
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "construct_kwargs": {
+      "aux_logits": true,
+      "init_weights": false,
+      "transform_input": false
+    },
+    "checkpoint_sha256": "4a6c56de028bc553f12601886f81fab4af26c4db07814602a88a85164e85a730",
+    "source_sha256": "0cc3c7bd75056d25e46cba549dc184522069b81e9787eff6df84f397bd52a5ef",
+    "weights_id": "Inception_V3_Weights.IMAGENET1K_V1"
+  },
+  "vgg16": {
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "checkpoint_sha256": "b706924c3290693b78d8fa573e531c6f278735381ca70ee2c8e0c1f522f607cc",
+    "source_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+    "weights_id": "VGG16_Weights.IMAGENET1K_V1"
+  },
+  "mobilenet_v2": {
+    "preprocess": {
+      "size": 224,
+      "interpolation": "bilinear",
+      "antialias": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "crop": false
+    },
+    "checkpoint_sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
+    "weights_id": "MobileNet_V2_Weights.IMAGENET1K_V1"
+  },
+  "convnext_tiny": {
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "checkpoint_sha256": "cfdc45bdd51ae6611f63c2dcf567609ab84c7fcd24474d9ee957cbd96068f54a",
+    "source_sha256": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+    "weights_id": "ConvNeXt_Tiny_Weights.IMAGENET1K_V1"
+  },
+  "vit_base_patch16_224": {
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "size": 224,
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "construct_kwargs": {},
+    "checkpoint_sha256": "ef89f481975ffa4f46e9f8ad21fd6f95ebe579f354be7fa8efab2799760686d5",
+    "source_sha256": "d4d98fa05e0c8c50095f79df633dc2862ca52cb8128deeaa616c7f698fc6cf59",
+    "weights_id": "vit_base_patch16_224:local-or-ModelScope-canonicalized"
+  },
+  "swin_tiny_patch4_window7_224": {
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "checkpoint_sha256": "63db7df60bcc5626b40c321daba3c528695656e81f8831cbdf905f64c7a3f3e3",
+    "source_sha256": "4d7d61fb43a9093e1deb6b9d6216000677ae8920e6fe4d42bfdde546d93aa833",
+    "weights_id": "swin_tiny_patch4_window7_224:local-or-ModelScope-canonicalized"
+  },
+  "pit_b_224": {
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "checkpoint_sha256": "4cd64144f6745111cd627bfa2b053125984df0344b0ec8b575cab3ba62c60fe0",
+    "source_sha256": "296a53a0c700167e5300c08763a8f6147485c9796cb68cdbaa843d2809c9c9b5",
+    "weights_id": "pit_b_224:local-or-ModelScope-canonicalized"
+  },
+  "cait_s24_224": {
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "checkpoint_sha256": "431e700e90d1b3823135dfac38c72a816b5251b9255e9804c83537f60eec4b5d",
+    "source_sha256": "4a1cd2bac4c0bcfd1204e38b23a88f2be806d6d2ae523c630b06c9c702d7aa96",
+    "weights_id": "cait_s24_224:local-or-ModelScope-canonicalized"
+  },
+  "beit_base_patch16_224": {
+    "preprocess": {
+      "size": [
+        224,
+        224
+      ],
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "interpolation": "bicubic",
+      "antialias": true,
+      "crop": false,
+      "geometry": "same frozen project resize-only tensor evaluation"
+    },
+    "checkpoint_sha256": "045f8d321781bfb1cd22967f7e10b4a694eb01c9d0482f3f62b3864649fcffea",
+    "tagged_model": "beit_base_patch16_224.in22k_ft_in22k_in1k",
+    "repo": "timm/beit_base_patch16_224.in22k_ft_in22k_in1k",
+    "revision": "b3bf22e110de4332c9df8fe98497bdfe15ef5098"
+  },
+  "crossvit_15_240": {
+    "preprocess": {
+      "size": [
+        240,
+        240
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "interpolation": "bicubic",
+      "antialias": true,
+      "crop": false,
+      "geometry": "same frozen project resize-only tensor evaluation"
+    },
+    "checkpoint_sha256": "c879f65c642eb615fd08b7478d66c43853ed6ed513b9ac3effcb7f58ae8de3b2",
+    "tagged_model": "crossvit_15_240.in1k",
+    "repo": "timm/crossvit_15_240.in1k",
+    "revision": "fb5bfd2b927bc9c1d664af8d870873829890e76d"
+  },
+  "visformer_small": {
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "checkpoint_sha256": "7d45d6f1e2ab1bbc433d4df928b59bfc010deef1376e08b17e7a15107e43fa66",
+    "source_sha256": "06966b9df3f2e8b940ec71f8c420e38f52147d4ff043c7edd01b8b2876d42cfd",
+    "weights_id": "visformer_small:local-or-ModelScope-canonicalized"
+  },
+  "levit_256": {
+    "preprocess": {
+      "size": 224,
+      "interpolation": "bilinear",
+      "antialias": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "crop": false
+    },
+    "checkpoint_sha256": "b580ab1e0387e6c0845bd0675de452232733b2ee90b63297201bc9527aa9d673",
+    "weights_id": "timm/levit_256.fb_dist_in1k"
+  },
+  "clip_rn50": {
+    "checkpoint_sha256": "da0baa37fb2211eee5729ab69ed587eb10d48f5b7076ceeed01552fc3d4cb4ee",
+    "pretrained": "openai",
+    "prompt": "A photo of a {class}.",
+    "architecture": "RN50"
+  },
+  "clip_vit_b32": {
+    "checkpoint_sha256": "e6d1bd7789aa45192b3bf90570a789b478bae1b74ebcce7eddd908e83a2b7c31",
+    "pretrained": "openai",
+    "prompt": "A photo of a {class}.",
+    "architecture": "ViT-B-32"
+  },
+  "openclip_h14": {
+    "checkpoint_sha256": "0084e75319a50ad85ef45377bad5bc38f2f58824459eb690048d51c9f8863be5",
+    "pretrained": "laion2b_s32b_b79k",
+    "prompt": "A photo of a {class}.",
+    "architecture": "ViT-H-14"
+  },
+  "siglip": {
+    "checkpoint_sha256": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8",
+    "prompt": "This is a photo of {class}.",
+    "files": {
+      "config.json": "cd85b3d28829722820bcb89a2cfbb4160e55fd359249a3044da724166a8d9688",
+      "model.safetensors": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8",
+      "preprocessor_config.json": "d11ccb80f15d358a11bdb070e92e2d889005874b7db15823d5f10d9b2533b14a",
+      "provenance.json": "b9b8fde7a6c0890202b29579ba03ec31a86d2ba3b25b0d04efdce782c3a29738",
+      "special_tokens_map.json": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+      "spiece.model": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+      "tokenizer.json": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+      "tokenizer_config.json": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb"
+    }
+  },
+  "blip2_flan_t5_xl": {
+    "prompt": "Please describe this image in one concise sentence.",
+    "files": {
+      "added_tokens.json": "61cc266f300a23591ea4c0d216f64b4af16b6ef372c4083ca0a111d667c3df76",
+      "config.json": "e84bd1b01fd28fdddc25c28116473d86c4f9968e739ff48daab317480c863b96",
+      "generation_config.json": "a87bb55053109274ee3adf4c506e4994959233be2071e87dee239a7b6feea5e4",
+      "model-00001-of-00002.safetensors": "23bb7a7a78644afa9a138dd6c4360edf51ca5fc6da1c5d01f147b964ad7c0c6d",
+      "model-00002-of-00002.safetensors": "c77bd5bcdbc0945c57444d34d28bd4452dc715c3d8aef54e2e91459fdafb7e03",
+      "model.safetensors.index.json": "544765d9d3c33ee9f875a4f196a8a76d7ef4be9cbe1284f3ae2a4888565c6529",
+      "preprocessor_config.json": "231d39b9cf3312f5ea2d82b6ea0a2da82cb5b1bd492ccb9feb7dde1303b2dfb5",
+      "processor_config.json": "5d33768c38eb7d1963c10c78f2753f6de714ff96744217cf9b2647d83abd016a",
+      "pytorch_model.bin.index.json": "019a5eb31326b1313ac6e2af072f9ee731f887b2ebd5853e5345c85b58fa3e1a",
+      "special_tokens_map.json": "7a1985a994c41886db38c719d2a3d2f40606663cc19d7c5d6a85d349320e06d2",
+      "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+      "tokenizer.json": "9e7f8634597e8e717576e3ff4007b63b1c5c059e20b26d4fd9fe483f24f9efd3",
+      "tokenizer_config.json": "d9b923bf12b1a3e040f719270a5c84745ed4a16468d0ef81b5e72463dca4d30b"
+    }
+  },
+  "instructblip_vicuna_13b": {
+    "prompt": "Please describe this image in one concise sentence.",
+    "files": {
+      "added_tokens.json": "43899cb5463fdf09bfa9589fdb02b7008d20ed18acffe87c9d850fb4f38b4763",
+      "config.json": "678244623f02caca8c94a0062e9a66e4fe6cee4bde8056ac85aaec550f586691",
+      "generation_config.json": "b5ec2ab76bff85eab9068a662a12a9889b62ac69e4936d574f5c0089e97299cf",
+      "model-00001-of-00006.safetensors": "428b0d5ca487f34d774946392802451e88691722fd942e73b1b6f0938de71cba",
+      "model-00002-of-00006.safetensors": "87f01b7cee567a2b709c7d7d543fdaafcf2c9fa62a7f3483dc11d7df8cef3304",
+      "model-00003-of-00006.safetensors": "b0db3116a9d7772293d490edcda023fde18d5d05c23e986c7cb5b90f4c97a7ff",
+      "model-00004-of-00006.safetensors": "1cbda65d83efac99725d0b9711ef266d56bfa71ad60dbbca4bcd3fd1aa4901dc",
+      "model-00005-of-00006.safetensors": "9b770fa3b52491d50b123fefba46f03495e4055b93e018f1c55bac3bf06646a3",
+      "model-00006-of-00006.safetensors": "78e6f106ac84f3dfb2ce0c1efc59fe8436ab9d85dcd306c8d0e46e7b8839dcda",
+      "model.safetensors.index.json": "bd8c78a0014b427474b02db2f0bdce12ba0b337600ac29da4dce24a810124e09",
+      "preprocessor_config.json": "0409a754b231e1931d694220367dac733afdc6661ecf29db040198d2b9486c1b",
+      "processor_config.json": "dae8f8e708d64b7ad2475a7145d8bfbb2696ea20b3dc1b69f18b73b84caa283c",
+      "pytorch_model.bin.index.json": "dce8f19a60ae6c505a24cc6ebf73a2e780e19d967bb23db660039a576c3709d4",
+      "special_tokens_map.json": "825de05c00a17c51fb9d2832a317fe8b6237a9135b3b5330a02e035fa52b87f5",
+      "tokenizer.json": "bc79f5e10242caa1d0dc930ed37667d71bd5bc0a1250fb5b66d622dc8e06034e",
+      "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+      "tokenizer_config.json": "825bc583c1953c54def626a87a35db348d1d1ec530bd704cf0a39521cb5745c8"
+    }
+  },
+  "llava_1_5_7b": {
+    "prompt": "Please describe this image in one concise sentence.",
+    "files": {
+      "added_tokens.json": "a94c56096001713e3eb9a34b1a545a8c1d5e8034ed2fb81f897c8cb54b420121",
+      "chat_template.json": "854445c0a45532ecbee1ae9aa31d4be19644060a156f2c88456f50f584261543",
+      "config.json": "0bde54495c54bcc346064a0d314b010d1c4d3ca7f7e583b6f711949a35352c0f",
+      "generation_config.json": "3a6dc8c202be258023f58a03f804bdcacf138b8a2cc7492be2530e16945a0951",
+      "model-00001-of-00003.safetensors": "c11dbf016ee7d35ee130c19b67e20eb04873996006f424b7bcbd453b6517ee66",
+      "model-00002-of-00003.safetensors": "46df6c6e5fad297fe7fbca4963dcf180cb1d0528cabc884d1f603311fed01328",
+      "model-00003-of-00003.safetensors": "4f06177c37ca13944e73b57dd6d051767b950dffc12400c700dfa2509c24c697",
+      "model.safetensors.index.json": "73af906b5ac12aea6eddf104d482d2a50bca30b20d61ee9f6c5269d3427a6991",
+      "preprocessor_config.json": "a8d5e64ee5c07ff6d70142856d178ac39d0563da3612e32110fa824f5337b7a1",
+      "processor_config.json": "fef918d6ba333f72a066877965bc4a162308568ba62aa90c806caedf7b45d64e",
+      "special_tokens_map.json": "358c249e2fb29060c6b73157d428853b0c48710deffc8ee670ab1013880946c9",
+      "tokenizer.json": "30e1294abd835edfebb24618fce6f47c21ffb2b2802520d150bdee0b808b47cb",
+      "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+      "tokenizer_config.json": "79b7f1ebceddf7235f3791c387d781818b0c7e7cf868d0e4f71896a55b949833"
+    }
+  },
+  "internvl3_8b": {
+    "prompt": "Please describe this image in one concise sentence.",
+    "files": {
+      "added_tokens.json": "222d504fd2fb42e08a43b7ef6383a130483d34233f506b6ccc799655de48dff8",
+      "config.json": "2f651cf5dcad81635fcd688dc8aa569797a3d829b9d0644f489e1c7272b1c637",
+      "generation_config.json": "c142bebeae7dfc9ef119d3f12fb03022261ceef51320c75ead103af4d8e150c2",
+      "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "model-00001-of-00004.safetensors": "7a34fa2f58c41aa1e6dbf28e9f4e43be590fb6077d33e4befe54a8413db03641",
+      "model-00002-of-00004.safetensors": "11a0e1a80e29b9451771e03b9b2da118cfd8da0912631b6de0d4e1137f63dffc",
+      "model-00003-of-00004.safetensors": "8b578604029b9046396b61bf4ae223e0e85c9e89e138da067505bc6f7f9de921",
+      "model-00004-of-00004.safetensors": "6814f162cc1ca061db92cb8808c7202876d8c1a56a0e7e856db12b21cba23a28",
+      "model.safetensors.index.json": "5551d292e2be31ed9c4fd016d99389127e55a6f2316519c7621cd2fdd9b0dfd4",
+      "preprocessor_config.json": "af09ffbe57900d5ae07f93f4c20693559a272e32fa6c5f816132cb71985aac98",
+      "processor_config.json": "3511f4ae65c2fa5c1ab6a0fb2bb2fe767d6f0ee53ba412953b33acc892327c2a",
+      "special_tokens_map.json": "e847a86633f2470a0d9fed41b5a36ff1f4435050929aa80b28c41d28420501b2",
+      "tokenizer.json": "7cc80b7e20adf8bf6f6ca442bf1abfac8056bb3b7d3e0b11c9d497d3e79398c9",
+      "tokenizer_config.json": "b336af8282760f5e596726eb9834ce20dd6625d55aa7df73030ef4c59028567f",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "qwen3_5_9b": {
+    "prompt": "Please describe this image in one concise sentence.",
+    "files": {
+      "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+      "merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+      "model.safetensors-00001-of-00004.safetensors": "db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e",
+      "model.safetensors-00002-of-00004.safetensors": "31c7d7e2dd5d207840b31cc59083c8f4c4718959149e0358c0364052bb9a0330",
+      "model.safetensors-00003-of-00004.safetensors": "7ec36ba3a4176a44c3c0876ad80c56a2f70c84bf008d82e9501df642f17dadec",
+      "model.safetensors-00004-of-00004.safetensors": "b62b0c4cd7e44edee103ee8f4fe225f246d5e768e07bfd5f25b63a8aa1fdd0c6",
+      "model.safetensors.index.json": "26d3539b516be613f39563617cb9d33b3f83d401298125be392c80cefb8f7fe5",
+      "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+      "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+    }
+  },
+  "ens3_adv_inception_v3": {
+    "preprocess": {
+      "size": [
+        299,
+        299
+      ],
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "interpolation": "bilinear",
+      "antialias": true,
+      "crop": false
+    },
+    "checkpoint_sha256": "d51ed2e051df31eaeb3b59c35d71bf23cb0f2d98966e131b295839c520d1f530",
+    "source_sha256": "77d86576557bba7084d4f94e14e8689e175db0dc86a83d839d3472060479e414",
+    "source": "tf2torch_ens3_adv_inc_v3.py",
+    "weights": "tf2torch_ens3_adv_inc_v3.npy",
+    "url": "https://github.com/ylhz/tf_to_pytorch_model/releases/download/v1.0/tf2torch_ens3_adv_inc_v3.npy"
+  },
+  "ens4_adv_inception_v3": {
+    "preprocess": {
+      "size": [
+        299,
+        299
+      ],
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "interpolation": "bilinear",
+      "antialias": true,
+      "crop": false
+    },
+    "checkpoint_sha256": "d89c70e60ea3d23a869febe1f0d7273e1b42a32c4845d8cbd79fad7707e71e46",
+    "source_sha256": "c775596e78ce97bcd291367f5a670105458e5710ad7af664152260a35ca00142",
+    "source": "tf2torch_ens4_adv_inc_v3.py",
+    "weights": "tf2torch_ens4_adv_inc_v3.npy",
+    "url": "https://github.com/ylhz/tf_to_pytorch_model/releases/download/v1.0/tf2torch_ens4_adv_inc_v3.npy"
+  },
+  "ens_adv_inception_resnet_v2": {
+    "preprocess": {
+      "size": [
+        299,
+        299
+      ],
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "interpolation": "bilinear",
+      "antialias": true,
+      "crop": false
+    },
+    "checkpoint_sha256": "609af10cd528b85fdaf6ec918a0db608d7f5cd74bf5bb0b56591b4c31a58ab74",
+    "source_sha256": "c172c8af0c31ec36fb717a086bf53ae366d16a7960648dc981e51692f6248ea8",
+    "source": "tf2torch_ens_adv_inc_res_v2.py",
+    "weights": "tf2torch_ens_adv_inc_res_v2.npy",
+    "url": "https://github.com/ylhz/tf_to_pytorch_model/releases/download/v1.0/tf2torch_ens_adv_inc_res_v2.npy"
+  }
+}

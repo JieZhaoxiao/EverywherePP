@@ -1,0 +1,11 @@
+You are given a montage of candidate local views generated from one
+clean image. The original image class is "{original_class}".
+Each view is labeled with an ID from 0 to {num_views_minus_one}.
+
+Rank all views so that the earlier views together retain informative,
+complementary visual cues for recognizing the original class.
+Place redundant or uninformative views later.
+
+Return only a JSON object with the key "ranking", containing all view
+IDs exactly once, ordered from highest to lowest priority.
+Do not return scores or explanations.
